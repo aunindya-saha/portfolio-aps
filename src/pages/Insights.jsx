@@ -8,57 +8,75 @@ const STORY_PAGES = [
     title: "Where It Started",
     content: (
       <>
-        I completed my undergraduate degree in Computer Science and Engineering at the{" "}
-        <a href="https://mist.ac.bd/" target="_blank" rel="noopener noreferrer" className={linkClass}>
+        I studied Computer Science and Engineering at the{" "}
+        <a
+          href="https://mist.ac.bd/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={linkClass}
+        >
           Military Institute of Science and Technology (MIST)
-        </a>
-        , Dhaka. My thesis was supervised by Nusrat Sharmin ma&apos;am, who guided me through the hardest, most rewarding
-        stretch of my university life. Today I continue to work with her as a Research Assistant under Associate
-        Professor Dr. Nusrat Sharmin, turning what began as a thesis into a long-term research journey.
+        </a>{" "}
+        in Dhaka. During my undergraduate thesis, my supervisor, Dr. Nusrat Sharmin,
+        helped me turn a broad interest in machine learning into a question I could
+        test: how can we choose good training settings when some classes have far
+        fewer examples than others? I now work with her as a Research Assistant at
+        MIST, where I apply computer vision to projects such as flood mapping and
+        air quality estimation.
       </>
-    )
+    ),
   },
   {
     id: 2,
     title: "The Research Side",
     content: (
       <>
-        Research has become the thread that ties my work together. I have worked hands-on with PyTorch, TensorFlow,
-        Scikit-learn, OpenCV, Hugging Face, QLoRA, XGBoost, SHAP, Sentence-BERT, ChromaDB and YOLO, and my questions
-        have travelled across several domains: medical image classification, computer vision, NLP and job
-        recommendation, retrieval-augmented generation, explainable and fair AI, and the effect of generative AI on how
-        students learn. My thesis compared LLM-driven and traditional hyperparameter optimization for imbalanced
-        medical images, and my first two papers reached IEEE ICCIT 2025.
+        For my thesis, I compared six traditional hyperparameter optimization
+        methods on an imbalanced white blood cell image dataset. I then used
+        results from earlier training runs to help language models suggest new
+        settings. I presented the benchmarking work at IEEE ICCIT 2025, where I also
+        co-authored a paper comparing Sentence-BERT with keyword-based methods for
+        job matching. In other projects, I have fine-tuned a small language model
+        for biomedical question answering, used SHAP to explain crop
+        recommendations, and studied how students use generative AI in their
+        learning. Depending on the project, I work with tools such as PyTorch,
+        TensorFlow, scikit-learn, OpenCV, Hugging Face, QLoRA, XGBoost, ChromaDB,
+        and YOLO.
       </>
-    )
+    ),
   },
   {
     id: 3,
     title: "The Development Phase",
     content: (
       <>
-        Before research took the lead, I learned by building. I shipped full-stack apps with React, Node.js, Express,
-        MongoDB and PostgreSQL, a cross-platform student network in Flutter, and a desktop management tool in JavaFX.
-        Later came FastAPI and Flask backends, Docker, and AWS CI/CD pipelines during my industrial traineeship at JB
-        Connect Ltd. Those years taught me that a model only matters once real people can use it, and that habit still
-        shapes how I build.
+        I learned software development by building applications for problems I
+        could see around me. I worked on a marketplace for agricultural products
+        using React, Node.js, Express, and MongoDB, a Flutter app connecting MIST
+        students and alumni, and a desktop management tool in JavaFX. I have also
+        worked with PostgreSQL and built APIs with FastAPI and Flask. During my
+        traineeship at JB Connect Ltd., I helped build a conversational AI app and
+        set up automated testing and deployment with Docker and AWS. That
+        experience changed what I pay attention to when I build a model. I also
+        think about how someone will use it and how I will test the system around it.
       </>
-    )
+    ),
   },
   {
     id: 4,
     title: "What Drives Me Now",
     content: (
       <>
-        I am most drawn to deep learning and trustworthy AI: models that are not only accurate, but explainable, fair,
-        and honest about what they do not know. I want to build systems people can rely on, in places like healthcare,
-        agriculture and education where mistakes carry real cost. From January I will also be teaching, and I am looking
-        forward to helping the next batch of students learn AI the way I wish I had: by building things that work.
+        I want to understand how deep learning models behave when data are limited
+      or when they encounter examples that differ from their training data. In
+      healthcare, agriculture, and education, that means asking whose cases a
+      model misses, how it reaches a decision, and when it should signal
+      uncertainty. In January, I will start teaching Mathematics 1 and 2
+      (Advanced Calculus) at ISU, as an adjunct lecturer.
       </>
-    )
-  }
+    ),
+  },
 ];
-
 export const Insights = () => {
   return (
     <motion.div
